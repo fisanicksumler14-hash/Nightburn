@@ -1,0 +1,174 @@
+/* This sheet is only appended in the immersive Android player. */
+:root {
+  --safe-x: max(env(safe-area-inset-left,0px),env(safe-area-inset-right,0px));
+  --safe-y: max(env(safe-area-inset-top,0px),env(safe-area-inset-bottom,0px));
+  --side: max(4.6vw,calc(var(--safe-x) + 14px));
+  --control-side: max(3.4vw,calc(var(--safe-x) + 12px));
+  --touch-bottom: max(4.4vh,calc(var(--safe-y) + 10px));
+  --pad: clamp(48px,min(8.8vw,16vh),88px);
+}
+html { -webkit-text-size-adjust: 100%; overscroll-behavior: none }
+#expand, #play kbd, #tips { display:none }
+.mobile { display:block }
+header, footer { left:var(--side); right:var(--side) }
+nav button { min-width:38px; min-height:38px }
+#overlay { padding:calc(var(--safe-y) + 5px) calc(var(--safe-x) + 8px) }
+#overlay article { max-height:100%; max-width:100%; overscroll-behavior:contain }
+#dismiss { width:42px; height:42px; top:0; right:3px; z-index:2 }
+#dismiss svg { width:19px; height:19px }
+#sheet .choices button, #sheet .plain, #sheet .cta, #sheet .goto { min-height:35px }
+#sheet .choices button { font-size:1em; padding:.55em .82em }
+#sheet .plain, #sheet .cta { min-height:39px }
+#sheet .row { min-height:2.75em; gap:4px }
+#sheet .row .value { text-align:right }
+#sheet .tabs button { min-height:35px }
+#sheet .pilot { min-height:36px }
+#sheet .scrollbox { scrollbar-width:thin; scrollbar-color:#556780 transparent }
+#sheet .brief { min-height:0 }
+#sheet .brief .row { min-height:2.2em }
+#game, #hud button { touch-action:none }
+#touch {
+  display:flex; align-items:flex-end; justify-content:space-between;
+  position:absolute; left:var(--control-side); right:var(--control-side);
+  bottom:var(--touch-bottom); gap:5px;
+}
+#touch > div { display:flex; gap:clamp(5px,1.1vw,14px) }
+#touch button {
+  width:var(--pad); height:var(--pad); background:#0613219e; color:white;
+  border-radius:20%; border:1px solid #ffffff91; font-size:clamp(12px,3.5vh,18px);
+  letter-spacing:0; font-weight:700; transition:none; touch-action:none;
+  box-shadow:inset 0 1px 9px #e5feff0c,0 2px 8px #0002;
+}
+#touch > div:first-child button { width:calc(var(--pad)*1.12); font:calc(var(--pad)*.76)/1 Arial }
+#touch button[data-key=ShiftLeft] { color:var(--ice); border-color:var(--ice); font:calc(var(--pad)*.34) Race,Arial }
+#touch button[data-key=ArrowUp] { background:#c73c10cd; border-color:#ffb398 }
+#touch button.held, #touch button[data-key].held { color:white; background:var(--hot); border-color:white; transform:scale(.95) }
+#touch button[data-key=ShiftLeft].held { color:#06262f; background:var(--ice) }
+#stop, #changeView {
+  position:absolute; right:var(--control-side); background:#06122299; color:white;
+  width:42px; height:40px; padding:10px; transform:skew(-7deg);
+}
+#stop { top:var(--touch-bottom) }
+#changeView { top:calc(var(--touch-bottom) + 45px) }
+#stop svg, #changeView svg { width:100%; height:100%; transform:skew(7deg) }
+#stop:active, #changeView:active { background:var(--hot) }
+#placebox { left:var(--control-side) }
+.timing { right:calc(var(--control-side) + 53px) }
+#studio>div { left:var(--control-side); top:var(--touch-bottom) }
+#studio aside {
+  max-width:calc(100vw - var(--safe-x)*2 - 12px);
+  bottom:calc(var(--safe-y) + 6px); gap:.5em; padding:.48em .6em;
+}
+#studio select, #studio input, #studio button { min-height:35px; padding:.42em .62em }
+#studio input { padding:0; margin:0; touch-action:none }
+#studio label { gap:.38em }
+#studio aside span { display:none }
+@media (min-aspect-ratio:1/1) {
+  :root { --size:clamp(12px,min(1.75vw,3.15vh),18px) }
+  header { top:calc(var(--safe-y) + 1.1vh) }
+  footer { bottom:calc(var(--safe-y) + .6vh) }
+  footer button { min-height:33px }
+  #home { padding-top:1.2vh }
+  #home h1 { margin-bottom:3.6vh }
+  .logo { width:min(31vw,42vh) }
+  .home-buttons { width:clamp(166px,min(29vw,49vh),330px); gap:.45vh }
+  .home-buttons .cta { height:clamp(38px,10.8vh,65px); margin-bottom:1.3vh }
+  .home-buttons .link { height:clamp(32px,9.4vh,50px) }
+  #hud { font-size:clamp(11px,3vh,18px) }
+  #placebox, .progress, .timing { top:var(--touch-bottom) }
+  #rank { font-size:3.5em }
+  #rank.solo { font-size:1.96em }
+  #skillGoal { display:block; font-size:.93em }
+  #venue { margin-top:.25em }
+  #turnCue { margin-top:.42em }
+  #timer { font-size:1.78em }
+  #radar, .dash { bottom:calc(var(--touch-bottom) + var(--pad) + 9px) }
+  #radar { display:block; left:var(--control-side); width:23vh; height:23vh }
+  .dash { right:var(--control-side); width:25vh; height:25vh; font-size:1.75vh }
+  article.wide {
+    width:min(96vw,72em); height:min(100%,50em); padding:.5em 1.05em .85em;
+    font-size:clamp(11.5px,min(1.55vw,3.1vh),17px);
+    display:grid; grid-template-columns:auto minmax(0,1fr); gap:0 1em;
+    grid-template-rows:auto minmax(0,1fr); overflow:hidden;
+  }
+  .wide #headline { grid-area:1/1; font-size:1.52em; margin:0; align-self:center }
+  .wide #caption { grid-area:1/2; min-height:2.66em; display:flex; align-items:center; font-size:1em; letter-spacing:.09em }
+  .wide #sheet { grid-area:2/1/3/3; display:grid; grid-template-rows:auto minmax(0,1fr); min-width:0 }
+  .wide .tabs { margin-bottom:.5em; padding:0; font-size:1em }
+  .wide .tabs button { padding:.55em .7em }
+  .wide .rounds { display:grid; grid-template-columns:39% minmax(0,1fr); gap:1.12em; min-height:0; grid-template-rows:minmax(0,1fr) }
+  .wide .routeList { min-height:0; height:auto; flex:1 }
+  .wide .round { padding:.56em .68em; min-height:3.88em; gap:.66em }
+  .wide .round small { font-size:.79em }
+  .wide .round b small { margin-top:.18em }
+  .wide .leftPane { min-height:0; gap:.46em; margin:0 }
+  .wide .ace { min-height:37px; padding:.28em .52em }
+  .wide .prize { padding:.43em .75em; gap:.62em }
+  .wide .rightPane { display:grid; grid-template-rows:minmax(0,1fr) auto auto; padding:0 .44em; min-height:0 }
+  .wide .rightPane .cta { margin:0 auto }
+  .wide .citypic { height:clamp(54px,16vh,160px) }
+  .wide .citycopy { left:.86em; bottom:.53em }
+  .wide .citycopy b { font-size:1.45em; line-height:1.2 }
+  .wide .citycopy small { font-size:.77em; margin-bottom:.09em }
+  .wide .citycopy strong { font-size:.92em }
+  .wide .outline { right:.68em; bottom:.5em; max-height:87% }
+  .wide .details { letter-spacing:0; font-size:.92em; margin:.4em 0 }
+  .wide .tasks { padding:.38em 0; gap:.15em }
+  .wide .tasks > div { min-height:1.68em; font-size:1em }
+  .wide .pilot { height:3.35em; gap:.6em }
+  .wide .pilot .carIcon { width:5.4em }
+  .wide .pilot span { font-size:1.04em }
+  .wide .pilot small { white-space:nowrap; font-size:.9em }
+  .showroom { height:100%; grid-template-columns:repeat(4,minmax(0,1fr)); align-content:start }
+  #overlay:not([data-panel=event]):not([data-panel=tour]):not([data-panel=fleet]) article {
+    width:min(38em,92vw); padding:1em 1.54em 1.3em;
+  }
+  article:not(.wide) h3 { margin:.04em 0 .3em; font-size:1.62em }
+  article p { font-size:.94em; margin:.55em 0; line-height:1.55 }
+  #overlay[data-panel=pause] #sheet { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.56em }
+  #overlay[data-panel=pause] #sheet > :not(button) { grid-column:1/-1 }
+  #overlay[data-panel=pause] #sheet button { width:96%; margin:0 2% }
+  .aceArt .carIcon { width:min(52%,33vh); margin:.25em 0 }
+  .aceArt>b { font-size:5.7em }
+  body[data-page=garage] header { left:auto }
+  body[data-page=garage] .brand { display:none }
+  #garage .inner {
+    left:calc(var(--side) - 9px); top:50%; bottom:auto; transform:translateY(-50%);
+    max-height:calc(100% - var(--safe-y)*2 - 8px); width:clamp(229px,34vw,382px);
+    overflow-y:auto; overflow-x:hidden; padding:4px 10px; scrollbar-width:thin;
+    touch-action:pan-y; overscroll-behavior:contain; font-size:clamp(11.5px,min(1.67vw,3vh),17px);
+  }
+  #garage #model { font-size:2.23em!important; margin:0; text-overflow:ellipsis; overflow:hidden }
+  #garage .bikeNav { margin:.44em 0 }
+  #garage .bikeNav button { min-height:35px; min-width:37px }
+  #garage #perf { display:flex; gap:1em }
+  #garage #perf .row { margin:0; flex:1; flex-direction:column; align-items:flex-start; gap:.21em; font-size:.9em }
+  #garage #perf i { width:100% }
+  #garage h4 { margin:.59em 0 .42em }
+  #garage #paints { gap:5px }
+  #garage #paints button { aspect-ratio:auto; min-height:clamp(25px,6vh,42px); max-height:none }
+  #garage #paints button.on { outline-offset:1px }
+  #garage #tunes { flex-wrap:nowrap; gap:.24em }
+  #garage #tunes button { min-height:34px; padding:.5em .18em; font-size:.94em }
+  #garage #saveGarage { margin-top:.72em; min-height:38px; position:sticky; bottom:0 }
+  #garage .back { bottom:auto; top:calc(var(--safe-y) + 1.1vh); left:calc(var(--side) + clamp(229px,34vw,382px)); right:auto; min-height:40px; padding:0 .72em; background:#050e1d85 }
+}
+@media (min-aspect-ratio:1/1) and (max-height:375px) {
+  #home h1 { margin-bottom:2vh }
+  #garage h4 { margin:.42em 0 .34em }
+  #garage #model { font-size:1.88em!important }
+  #garage #perf { display:none }
+}
+@media (min-aspect-ratio:1/1) and (max-height:325px) {
+  #home .logo { width:32vh }
+  #home .home-buttons { gap:0 }
+  #skillGoal { display:none }
+  #studio aside { font-size:11px }
+  #studio input { width:4.7em }
+}
+@media (max-width:720px) {
+  #trackMusic span:not(.eq), #trackMeta { display:none }
+  #studio aside { gap:.35em }
+  #studio input { width:4.8em }
+  #studio select, #studio button { padding:.45em }
+}

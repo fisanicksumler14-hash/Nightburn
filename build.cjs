@@ -1,0 +1,11 @@
+const fs=require('node:fs'),path=require('node:path'),cp=require('node:child_process');
+process.chdir(__dirname);
+cp.execFileSync(process.execPath,['game/build.cjs'],{stdio:'inherit'});
+let html=fs.readFileSync('game/夜燃 · 巅峰之路.html','utf8');
+const css=fs.readFileSync('web/mobile.css','utf8');
+const mobile=fs.readFileSync('web/mobile.js','utf8').replace(';(() => {',';(() => {\n  if (!coarse.matches) return;');
+html=html.replace('</style>','\n@media (pointer:coarse) {\n'+css+'\n}\n</style>');
+html=html.replace('</script>', '\n'+mobile.replace(/<\/script/gi,'<\\/script')+'\n</script>');
+html=html.replace('<title>','<meta name="description" content="NIGHTBURN — an open-source browser arcade racer. 22 tracks, 44 cars, drifting, nitro and a 19-stage world tour. 夜燃，欢迎来玩。"><title>');
+fs.writeFileSync('Nightburn-2.0.1.html',html);
+console.log('Ready',Buffer.byteLength(html),'bytes. Open index.html or Nightburn-2.0.1.html.');

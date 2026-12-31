@@ -1,0 +1,15 @@
+node_modules/
+game/夜燃 · 巅峰之路.html
+*-build/
+*-work/
+*-private/
+*.p12
+*.jks
+*.keystore
+*.key
+*.dpapi
+*.pem
+.env
+.env.*
+tests/*.jpg
+tests/*.png

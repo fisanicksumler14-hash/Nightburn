@@ -1,0 +1,446 @@
+{
+  "version": "2.0.1",
+  "note": "Manifest self entries omit size and checksum to avoid circular dependencies.",
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 154,
+      "sha256": "26d78811071c4d82536829601cb0972de76e4818623d9dcdc381bc943c5764e1"
+    },
+    {
+      "path": ".nojekyll",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "AndroidManifest.xml",
+      "bytes": 1435,
+      "sha256": "c3fa14a0cca83362e8d47bcd3d469aad0d61c7de68b7ca7a39f635bb6702c52a"
+    },
+    {
+      "path": "build-web.cjs",
+      "bytes": 4110,
+      "sha256": "e604a9ea5964837deca117b3e9406effcc1b8613df6647dd78c96f6f2f81a9c9"
+    },
+    {
+      "path": "build.cjs",
+      "bytes": 961,
+      "sha256": "8d5e424ad4ff3f71ca680265ed748ad530bf60796a55ad0e7f66b774d5e6cf10"
+    },
+    {
+      "path": "build.ps1",
+      "bytes": 6368,
+      "sha256": "87e05947b43bbc5566f7867240c220ef26813b159052c408459f3197264e8eb0"
+    },
+    {
+      "path": "FILES.json",
+      "bytes": null,
+      "sha256": null
+    },
+    {
+      "path": "FILES.txt",
+      "bytes": null,
+      "sha256": null
+    },
+    {
+      "path": "game/air.js",
+      "bytes": 9392,
+      "sha256": "e070a2fc714ce12f28b39d811489c277d3d31f69e9dd9ac355f60743568c61d7"
+    },
+    {
+      "path": "game/app.js",
+      "bytes": 31106,
+      "sha256": "863290895f3e46cae165f8ccfe1a5e3eadca6ab2b1db2f5000d38d15fddfdca6"
+    },
+    {
+      "path": "game/assets/cars.png",
+      "bytes": 2975000,
+      "sha256": "12d6b8a49727b27f41750389635b61d08463c207f654aa674e45f14558a7f229"
+    },
+    {
+      "path": "game/assets/course0.jpg",
+      "bytes": 97806,
+      "sha256": "072b864924fce1d077c9ae248f94a93175311e9abc305d2f4787d21ea4944ed3"
+    },
+    {
+      "path": "game/assets/course1.jpg",
+      "bytes": 121310,
+      "sha256": "6401e0fd87828f385cda49ff371b2ecf8f2801474395d8609ce01960aa494112"
+    },
+    {
+      "path": "game/assets/course10.jpg",
+      "bytes": 116217,
+      "sha256": "99154971010dc3205151d920cb40d85d0b5b1e007626db7e9acd54933aa1ed3b"
+    },
+    {
+      "path": "game/assets/course11.jpg",
+      "bytes": 113890,
+      "sha256": "3e5c1d17ce3664958a554cd615444959cc73e5285200eb43aa71029b1cc6d578"
+    },
+    {
+      "path": "game/assets/course12.jpg",
+      "bytes": 127929,
+      "sha256": "0a2a39c5ea9ceb770198f326caf9826aa91da6587d9b63a7788136b8b7b3a0bf"
+    },
+    {
+      "path": "game/assets/course13.jpg",
+      "bytes": 115149,
+      "sha256": "9086861a17167c6092ff13ff6051849290a9e86a838234f37075c895300103a5"
+    },
+    {
+      "path": "game/assets/course14.jpg",
+      "bytes": 108529,
+      "sha256": "94fbba41f6837c5f93f2d88bf00962724eca27c28db7e4600f3443fc93037d74"
+    },
+    {
+      "path": "game/assets/course15.jpg",
+      "bytes": 119030,
+      "sha256": "cfbf30a3fd79e463272dc60f44243d94f024e406b4c9d886df92b0e4a29a193f"
+    },
+    {
+      "path": "game/assets/course16.jpg",
+      "bytes": 120800,
+      "sha256": "5d31305e52ae599ffa66a2c4e5cfada08dcc3ee4b1c3f91b4b72b19ea0684be6"
+    },
+    {
+      "path": "game/assets/course17.jpg",
+      "bytes": 117163,
+      "sha256": "60f2d3478836435f685ac005194bc45c4a8198b5a1ebc94f38e91f4db59feb97"
+    },
+    {
+      "path": "game/assets/course18.jpg",
+      "bytes": 106059,
+      "sha256": "ef4a45b923df0260f406ffee5ff5f6699e51ae45601265724aed2bdd915b7b43"
+    },
+    {
+      "path": "game/assets/course19.jpg",
+      "bytes": 116751,
+      "sha256": "944e107d893c4315096cdd1a545f36622951a183d7096a7ab4e15454cc2e4f5f"
+    },
+    {
+      "path": "game/assets/course2.jpg",
+      "bytes": 120838,
+      "sha256": "596359a865775adb8ad78821500917fd5a80bf2224c1c3168acee0f9377fc806"
+    },
+    {
+      "path": "game/assets/course20.jpg",
+      "bytes": 123058,
+      "sha256": "cd1fc3c371c2d275267d18b0da4e8c2870ba79f0d7d85d1211157610b3f0cfbf"
+    },
+    {
+      "path": "game/assets/course21.jpg",
+      "bytes": 120002,
+      "sha256": "3708cff125bc4f93694e3edbf46d7f53d4635454334929e0a47ebcf87647ca6a"
+    },
+    {
+      "path": "game/assets/course3.jpg",
+      "bytes": 111984,
+      "sha256": "c1db4e2e3a40a017af02cfca3a679b02d7d9dbcc3913d4f7f06fce3c0d970a57"
+    },
+    {
+      "path": "game/assets/course4.jpg",
+      "bytes": 125282,
+      "sha256": "6745815ba73f159a8af91f6c3175d61d6d8aa7dbc6a9868f5a102ae24c6e946b"
+    },
+    {
+      "path": "game/assets/course5.jpg",
+      "bytes": 123541,
+      "sha256": "e240324505a119213006ca3942f7435fdf88672b866cbb502c2649914d967358"
+    },
+    {
+      "path": "game/assets/course6.jpg",
+      "bytes": 97763,
+      "sha256": "8a78075261824d5978723e438eb701070629d6017ce8eb4a56148f841d55e304"
+    },
+    {
+      "path": "game/assets/course7.jpg",
+      "bytes": 119414,
+      "sha256": "da1377653d35457e9f764f57ed84a8fab066b4f2f12ab38b3848e60c6918da14"
+    },
+    {
+      "path": "game/assets/course8.jpg",
+      "bytes": 115920,
+      "sha256": "ca5a6e1901c9017c28937587b5e77a5ad19bf0c015cc5758eb31a7b480208379"
+    },
+    {
+      "path": "game/assets/course9.jpg",
+      "bytes": 126901,
+      "sha256": "c87112f139101f4622e56c69b5277ad4097992c948ab5542bb0ee2aa1e4d88ff"
+    },
+    {
+      "path": "game/assets/monaco.png",
+      "bytes": 2531240,
+      "sha256": "a5ece6017f541b9577dba56dafec5dc69e369a954e6c56a3793f78ebfe3367dd"
+    },
+    {
+      "path": "game/assets/weather.png",
+      "bytes": 7397701,
+      "sha256": "e9050317707fc08dee29c5ca78eccfec281d2f47190c62c443cd97ebbd21edd5"
+    },
+    {
+      "path": "game/audio.js",
+      "bytes": 14758,
+      "sha256": "2450142055741fa8edf88b37868ef8af246301e979efb1df7da351c55ac4d064"
+    },
+    {
+      "path": "game/BakeWeather.java",
+      "bytes": 3948,
+      "sha256": "f0ac8f58b64c1623af4e5b1ee4cb751cc148155687e941b474ef800b5cd8d5bb"
+    },
+    {
+      "path": "game/build.cjs",
+      "bytes": 1282,
+      "sha256": "83d00fbf808437c773989d65c44d8dd607190da424ff1cd4d9e8c49ab09ab632"
+    },
+    {
+      "path": "game/car.js",
+      "bytes": 73470,
+      "sha256": "57d04cc97b123b5eb410af1b7002156feccd3e7c389033380d29d2982d170a30"
+    },
+    {
+      "path": "game/cinema.js",
+      "bytes": 12125,
+      "sha256": "558d0444e19da3c4128f65a5ac51d2b47b11f67be0a0049623700c910028c046"
+    },
+    {
+      "path": "game/fleet.js",
+      "bytes": 3522,
+      "sha256": "b31c57dbb6c02e383349b4c109354bbe3ff74e50ad0f679c5a2318477908b984"
+    },
+    {
+      "path": "game/foothills.js",
+      "bytes": 4424,
+      "sha256": "3a2b10cd8c1b2338c612c18800304bf339f412aadf7b84cc10f544b4ad2c8a0d"
+    },
+    {
+      "path": "game/fx.js",
+      "bytes": 11975,
+      "sha256": "c2d3465209403cf8a1d40ca5748424a9c58fd8093103406f512c89faebab4d78"
+    },
+    {
+      "path": "game/horizon.js",
+      "bytes": 32637,
+      "sha256": "659f38a64ea887bdc8b2b2deb0b826b845752c8566d477c7ee6f08dec1b60fca"
+    },
+    {
+      "path": "game/landscape.js",
+      "bytes": 15926,
+      "sha256": "358e9791da26311e58b3f87786099d3620485fd8e932353263727234b93fd730"
+    },
+    {
+      "path": "game/night.css",
+      "bytes": 26008,
+      "sha256": "f99da572d5f17fd1174bf60c73564a9bff65acf7a9acacd140450baa47062335"
+    },
+    {
+      "path": "game/README.md",
+      "bytes": 9771,
+      "sha256": "4557cc1103b195b37a0deaf636bdd0689377015da82d749fa25127eae4a59f18"
+    },
+    {
+      "path": "game/scenery.js",
+      "bytes": 65643,
+      "sha256": "211aa52d0dc41d624d5de2903efdc7418fa8381bca663d19b3dc46614ee82b2f"
+    },
+    {
+      "path": "game/sim.js",
+      "bytes": 16374,
+      "sha256": "09589ef8b303624716b2bc9012a078dd88c9f09fd3e2c49529ebb273235b4e8d"
+    },
+    {
+      "path": "game/street.js",
+      "bytes": 19765,
+      "sha256": "a566a55f3ceb4f770d62c669d0b79883c9d0ddb5d35bd9db2fad5188100df3c7"
+    },
+    {
+      "path": "game/sunlight.js",
+      "bytes": 12835,
+      "sha256": "0172344955b351e619277d1c347185dbfac163a05eb4f95e626bd9ae099deeb5"
+    },
+    {
+      "path": "game/template.html",
+      "bytes": 8036,
+      "sha256": "106e44e68da461f828a626a7d9102797743224d53b884243eaac8003ebe3d180"
+    },
+    {
+      "path": "game/tour.js",
+      "bytes": 10770,
+      "sha256": "ca597191c894cc4fbc7f68fdbb473c6aae090f5219f6f42440d3eb9a424c5e85"
+    },
+    {
+      "path": "game/tracks.js",
+      "bytes": 44367,
+      "sha256": "fe02a095134f400003164255b8a7db06b908d6018e03586dbe155cccb2880a64"
+    },
+    {
+      "path": "game/vendor/FONT-LICENSE.txt",
+      "bytes": 6167,
+      "sha256": "046ee27d8bddc6b6ee08eee53c96dbf3ec1f6df561644e018507dd8ffcb11d31"
+    },
+    {
+      "path": "game/vendor/racing.woff2",
+      "bytes": 23780,
+      "sha256": "59b48100622b2dea5b10bbf9e98d02eecf20ea8ae000821877f2d470ec16ee55"
+    },
+    {
+      "path": "game/vendor/THREE-LICENSE.txt",
+      "bytes": 1081,
+      "sha256": "852e0e8699169bf9f6fdc6bda3e682d078dcbc738b5d33e74df594721bff271d"
+    },
+    {
+      "path": "game/vendor/three.min.js",
+      "bytes": 669884,
+      "sha256": "170c6789f43217c96b3170f4b42fafe135de7f7cd48497a4218f9757ee1d49fa"
+    },
+    {
+      "path": "game/world.js",
+      "bytes": 39958,
+      "sha256": "169f0cdded42e564448a8135dd8ec5d49ba76bb2dd579acf6d5ad69fe9df82f2"
+    },
+    {
+      "path": "index.html",
+      "bytes": 4677,
+      "sha256": "d5d4b84725b77f486f34b4b478ffed854c1cf7dc87b98cebf98689571b5e6cfe"
+    },
+    {
+      "path": "java/GameActivity.java",
+      "bytes": 12514,
+      "sha256": "f54084a5d47ffb587b4a55bb18f8ed8544c0cd71af7a7542d563c89beca631aa"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1187,
+      "sha256": "0797e217f6527aaecc295d4f163cf0bd8bc313fde7c63b98b8bfd3f2c3a628fc"
+    },
+    {
+      "path": "Nightburn-2.0.1.html",
+      "bytes": 21801921,
+      "sha256": "b76a42be7f2ee1c8b95d5d8a13a805c1b93b4e87a19f615f85ecd5d74d12ca6d"
+    },
+    {
+      "path": "Nightburn-Apex-2.0.1.apk",
+      "bytes": 15813570,
+      "sha256": "d437597b91a0c2957d9e80f6641f8f6b7a67cb31c97b804e85b5f361bbecbce9"
+    },
+    {
+      "path": "README.md",
+      "bytes": 8163,
+      "sha256": "26f3964cd22b141d57e74f805526b9f2485bc9c34743e62802cad86b3c188aa1"
+    },
+    {
+      "path": "res/drawable/emblem.xml",
+      "bytes": 504,
+      "sha256": "1e964de1c3b23f91107a74e4995d9de05f43e041e18bf84295403d572d5d1ea3"
+    },
+    {
+      "path": "res/drawable/racing.xml",
+      "bytes": 655,
+      "sha256": "bf0751d97450740d5012010736ec69df83112d6e33688d77665e1b869eec9fd9"
+    },
+    {
+      "path": "res/mipmap-anydpi-v33/launcher.xml",
+      "bytes": 254,
+      "sha256": "c0ee14a4e6609dd0b2ce58a9db3a470f14662588f99f9193c719d155163e98bb"
+    },
+    {
+      "path": "res/mipmap-anydpi/launcher.xml",
+      "bytes": 200,
+      "sha256": "fc444c42452af01022bbb302a5e8464af19e6f6518ead7a6c846aaba1e310712"
+    },
+    {
+      "path": "res/values-v31/theme.xml",
+      "bytes": 254,
+      "sha256": "73c6301c25d2de809e58da6623c4f252bec7b89c80e0421d8b2922f4e6ec14f0"
+    },
+    {
+      "path": "res/values/game.xml",
+      "bytes": 744,
+      "sha256": "c744ed133ef96f4843dd78edfc3087c89c5d2bba8b9c1482d5051bdf7a20b566"
+    },
+    {
+      "path": "screenshots/garage.jpg",
+      "bytes": 326627,
+      "sha256": "a9f1bd85cc7d775d506497bf0bb0aec588498dc3fdd9e0b4f652f5746aca8593"
+    },
+    {
+      "path": "screenshots/long-beach.jpg",
+      "bytes": 375093,
+      "sha256": "9d31376da7e1e6458a5da96fddd87b00e5d4f89e144859aaaada66e3b5ebaa16"
+    },
+    {
+      "path": "screenshots/singapore.jpg",
+      "bytes": 422433,
+      "sha256": "400f394b4dbfc283197ea6d67abb6a90ccfd706529c9ec16d82cfccf69718e12"
+    },
+    {
+      "path": "SHA256SUMS.txt",
+      "bytes": null,
+      "sha256": null
+    },
+    {
+      "path": "tests/csp-test.cjs",
+      "bytes": 7982,
+      "sha256": "797465aa917a41296b70f32bf0a80699eaf312976204bd23ba4546e2e0f5973c"
+    },
+    {
+      "path": "tests/finish.cjs",
+      "bytes": 2053,
+      "sha256": "77b6261653cf0ebee5e40ec646189f8c602bc0ccbc248c5c09f4fdc803e3d061"
+    },
+    {
+      "path": "tests/host-test.cjs",
+      "bytes": 7829,
+      "sha256": "5d245506996808a8b51b3db7f923867040f3b7922f34e0c6f72bfc9ed8ea6df6"
+    },
+    {
+      "path": "tests/html-smoke.cjs",
+      "bytes": 2366,
+      "sha256": "97fb8e70ec1581b36c412f061e19fea117ab1ded18d23af48e9304213a782b9c"
+    },
+    {
+      "path": "tests/profile.cjs",
+      "bytes": 2976,
+      "sha256": "a99af76c3fb9cbb2a3ad1b012f6691aadf9e70fdbc1a1c3c9e670a3efc8843d6"
+    },
+    {
+      "path": "tests/touch-recovery.cjs",
+      "bytes": 6615,
+      "sha256": "510857a11c3cd965337ebec819c97265608d7cdb24dc406ee081a71b13bf6ab8"
+    },
+    {
+      "path": "tests/tour-balance.cjs",
+      "bytes": 3553,
+      "sha256": "e061618e75956706838805ebe139447898c6315855e3288a1c467a8457159cca"
+    },
+    {
+      "path": "tests/upgrade.cjs",
+      "bytes": 4699,
+      "sha256": "6f981ba768f6c1a07f3dad598c6a6dfb41b463da5adbd8b7af42811136b4a91f"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "bytes": 1226,
+      "sha256": "9113263c822b3be29a9b700f2752a79324fcf218de358012334a46a51cd61175"
+    },
+    {
+      "path": "VERIFICATION.md",
+      "bytes": 2123,
+      "sha256": "4f366eaafd1097f64ba0592427115181390a39497a95d8a87baff3e5f06e25b7"
+    },
+    {
+      "path": "web/host.js",
+      "bytes": 1938,
+      "sha256": "5ef1cd60971fddd1c6fdee3b936a07af6ebe76cfef85ff065c816defd1bfd08a"
+    },
+    {
+      "path": "web/mobile.css",
+      "bytes": 9343,
+      "sha256": "f1dcb366ca384edd1b04961d0ada8f4fb7132612b441c60efa0c3f14c3554c12"
+    },
+    {
+      "path": "web/mobile.js",
+      "bytes": 3237,
+      "sha256": "6aa36cf7ea899833ce8af86781ee44f0905bab80f12bf40bc752c8cf4474678b"
+    }
+  ]
+}
